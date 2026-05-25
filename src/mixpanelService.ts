@@ -11,7 +11,7 @@ class MixpanelService {
     // Attempt to load token from Vite env variables
     const envToken = (import.meta as any).env.VITE_MIXPANEL_TOKEN as string;
     if (envToken && envToken.trim() !== '') {
-      this.initMixpanel(envToken.trim());
+      this.initMixpanel(envToken.trim());h
     } else {
       // Check localStorage for a temporary override token
       const storedToken = localStorage.getItem('mixpanel_temp_token');
@@ -30,6 +30,7 @@ class MixpanelService {
         debug: true,
         track_pageview: false, // We will track pageviews manually/programmatically to be explicit
         persistence: 'localStorage',
+                api_host: 'https://api-eu.mixpanel.com',
       });
       this.isInitialized = true;
       this.currentToken = token;
