@@ -11,7 +11,7 @@ class MixpanelService {
     // Attempt to load token from Vite env variables
     const envToken = (import.meta as any).env.VITE_MIXPANEL_TOKEN as string;
     if (envToken && envToken.trim() !== '') {
-      this.initMixpanel(envToken.trim());h
+      this.initMixpanel(envToken.trim());
     } else {
       // Check localStorage for a temporary override token
       const storedToken = localStorage.getItem('mixpanel_temp_token');
