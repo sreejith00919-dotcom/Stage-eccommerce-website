@@ -1,0 +1,6 @@
+{
+  "name": "E-Commerce Analytics Sandbox",
+  "description": "A fully-featured client-side e-commerce storefront integrated with Mixpanel analytics, featuring a live telemetry debug console to test product tracking events like views, cart modifications, and checkout.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
